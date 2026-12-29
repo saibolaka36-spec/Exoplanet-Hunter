@@ -1,0 +1,5 @@
+Lightkurve
+numpy
+matplotlib
+pandas
+astropy
